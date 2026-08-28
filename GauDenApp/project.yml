@@ -1,0 +1,19 @@
+name: GauDenApp
+
+options:
+  createIntermediateGroups: false
+
+targets:
+  GauDenApp:
+    type: application
+    platform: iOS
+
+    sources:
+      - path: .
+
+    settings:
+      base:
+        SWIFT_VERSION: 5.9
+        IPHONEOS_DEPLOYMENT_TARGET: 17.0
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.GauDenApp
+        GENERATE_INFOPLIST_FILE: YES
